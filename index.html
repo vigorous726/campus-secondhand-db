@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>校园二手交易平台数据库系统</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <nav class="nav">
+            <div class="brand"><span class="brand-mark">DB</span>校园二手交易平台</div>
+            <div class="nav-links">
+                <a class="active" href="index.html">首页</a>
+                <a href="items.html">商品列表</a>
+                <a href="users.html">用户列表</a>
+                <a href="orders.html">订单列表</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>校园二手交易平台数据库系统</h1>
+            <p>本页面使用浏览器端 SQLite 数据库展示建表、初始数据、查询、视图、聚合统计和购买事务，刷新页面后数据会保存在本机浏览器中。</p>
+        </div>
+    </section>
+
+    <main class="main">
+        <section class="section-title">
+            <h2>聚合统计</h2>
+            <span class="muted">统计商品总数、平均价格、已售数量和发布最多用户</span>
+        </section>
+        <div id="stats" class="grid"></div>
+
+        <section class="section-title">
+            <h2>查询与视图结果</h2>
+            <span class="muted">基本查询、连接查询、分组聚合与视图</span>
+        </section>
+        <div id="queryList" class="query-list"></div>
+    </main>
+
+    <script src="assets/app.js"></script>
+</body>
+</html>

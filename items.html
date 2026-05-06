@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>商品列表 - 校园二手交易平台</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <nav class="nav">
+            <div class="brand"><span class="brand-mark">DB</span>校园二手交易平台</div>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a class="active" href="items.html">商品列表</a>
+                <a href="users.html">用户列表</a>
+                <a href="orders.html">订单列表</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="section-title">
+            <h2>商品列表页面</h2>
+            <span class="muted">展示 item 表及卖家姓名</span>
+        </section>
+        <div class="toolbar">
+            <button id="updatePrice" class="button warn" type="button">修改 i003 价格为 66</button>
+            <button id="deleteUnsold" class="button danger" type="button">删除一个未售商品</button>
+            <button id="resetDb" class="button" type="button">重置数据库</button>
+        </div>
+        <div id="itemsTable"></div>
+
+        <section class="panel">
+            <h2>插入新商品</h2>
+            <form id="addItemForm" class="form-grid">
+                <label>商品名
+                    <input name="item_name" value="NotebookStand" required>
+                </label>
+                <label>类别
+                    <select name="category">
+                        <option value="DailyGoods">生活用品</option>
+                        <option value="Book">图书</option>
+                        <option value="Electronics">电子产品</option>
+                        <option value="Furniture">家具</option>
+                        <option value="Sports">运动用品</option>
+                    </select>
+                </label>
+                <label>价格
+                    <input name="price" type="number" min="0" step="0.01" value="28" required>
+                </label>
+                <label>卖家
+                    <select id="sellerSelect" name="seller_id"></select>
+                </label>
+                <label>&nbsp;
+                    <button class="button primary" type="submit">新增商品</button>
+                </label>
+            </form>
+            <div id="message" class="message"></div>
+        </section>
+
+        <section class="panel">
+            <h2>购买商品事务</h2>
+            <form id="purchaseForm" class="form-grid">
+                <label>未售商品
+                    <select id="unsoldSelect" name="item_id" required></select>
+                </label>
+                <label>买家
+                    <select id="buyerSelect" name="buyer_id" required></select>
+                </label>
+                <label>订单日期
+                    <input id="orderDate" name="order_date" type="date" required>
+                </label>
+                <label>&nbsp;
+                    <button class="button primary" type="submit">购买</button>
+                </label>
+            </form>
+        </section>
+    </main>
+
+    <script src="assets/app.js"></script>
+</body>
+</html>
